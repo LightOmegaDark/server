@@ -1,1 +1,1 @@
-## LightOmegaDark Changelog (2026-11-15)
+## LightOmegaDark Changelog (2026-12-02)
